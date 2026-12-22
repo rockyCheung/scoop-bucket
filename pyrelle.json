@@ -1,10 +1,10 @@
 {
-    "version": "2.1.15",
+    "version": "2.1.16",
     "description": "Pyrelle - AI development assistant: chat, pair-programming and fully autonomous task execution.",
     "homepage": "https://github.com/rockyCheung/Pyrelle",
     "license": "Proprietary",
-    "url": "https://github.com/rockyCheung/Pyrelle/releases/download/v2.1.15/Pyrelle.Setup.2.1.15.exe",
-    "hash": "e8ab500cfc38465b0e9a70e8a3d840f95e0bc37c1d1a68ba2a84af05bbcf0f00",
+    "url": "https://github.com/rockyCheung/Pyrelle/releases/download/v2.1.16/Pyrelle.Setup.2.1.16.exe",
+    "hash": "3e074939b255f59c1a83506bf76ece8a8d2340a1f4771aa938c62667754d28e4",
     "innosetup": false,
     "installer": {
         "args": ["/S"]
